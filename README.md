@@ -4,8 +4,9 @@ Arquivos pesados dos mapas 3D do [Analisador de demos CS2](https://github.com/Br
 
 - `de_*.vis`: malha completa do mapa
 - `de_*.tex`: texturas do mapa
+- `de_*.lum`: luz detalhada do mapa
 
-Os outros dados dos mapas (luz, céu e a versão leve) ficam na pasta `busca` do repositório do site.
+Os outros dados dos mapas (sondas de luz, céu, cenário, reflexos e a versão leve) ficam na pasta `busca` do repositório do site.
 
 Não apague, renomeie nem deixe este repositório privado: os mapas do site param de abrir nesses detalhes. Ao trocar um arquivo, suba o `?v=` dele em `fonte/busca/busca.js` e em `lineups.html`, no repositório do site.
 
